@@ -1,4 +1,4 @@
-# Academic Databank Wiki
+Academic Databank Wiki
 
-[[Database Documentation]]
+[[Database Documentation]] \
 [[API Documentation]]
