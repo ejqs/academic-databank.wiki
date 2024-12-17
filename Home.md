@@ -1,5 +1,5 @@
 # Academic Databank Wiki
 
-[Database Documentation](/Users/earlsab/Developer/academic_databank/academic-databank.wiki/Database Documentation.md)
+[Database Documentation](./Database%20Documentation.md)
 
-[API Documentation](/Users/earlsab/Developer/academic_databank/academic-databank.wiki/API Documentation.md)
+[API Documentation](./API%20Documentation.md)
