@@ -1,5 +1,3 @@
-# Database Structure
-
 ## User
 
 `sign_in_user` account that user uses to register; should be silliman; kept vague for manual access users
