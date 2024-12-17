@@ -1,3 +1,5 @@
-[Database Structure](./Database-Structure.md)
+# Academic Databank Wiki
 
-[API Documentation](./API Documentation.md)
+[Database Documentation](/Users/earlsab/Developer/academic_databank/academic-databank.wiki/Database Documentation.md)
+
+[API Documentation](/Users/earlsab/Developer/academic_databank/academic-databank.wiki/API Documentation.md)
