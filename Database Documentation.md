@@ -1,3 +1,9 @@
+## MongoDB Collections
+
+`accounts` = tokens \
+`users` = general user info (permissions, personal email account)
+`profiles` = customizable profile information (linkable to uni and personal emails)
+
 ## User
 
 `sign_in_user` account that user uses to register; should be silliman; kept vague for manual access users
