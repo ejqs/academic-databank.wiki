@@ -1,5 +1,3 @@
 # Academic Databank Wiki
 
-[[Database Documentation|Database Documentation.md]]
-
-[[API Documentation|API Documentation.md]]
+Click links in the side bar
