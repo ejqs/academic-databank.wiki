@@ -12,41 +12,45 @@
 - `2` for moderator account
   - can hide posts
 - `3` for admin accounts (research chairpersons)
+
   - can freeze accounts
     - force read only
   - can hide posts
   - can assign permissions
     - by default only 2 admin accounts can be assigned
   - can backup database (???)
-- ^^fyi: owner of posts^^
+    `personal_email` allows user access even after graduation (incase university deletes account)
+
+- server checks sign_in_user or personal_email for permission level
+
+`last_submission_time` unix timestamp
+
+`rate_limit` int; submissions per day; default 5
+
+- -1 for every new post until 1 is reached
+  - allows new users to backtrack their papers and submit past papers
+- calculates `last_submission_time` before allowing Create Operation
+- Admin can be contacted for mass upload if need
+
+`isFrozen` bool; prevents CUD of own works for abusive accounts. Used for Silliman accounts.
+
+`favorites` list of uuids; posts that have been favorited by user
+
+### SIDE NOTE
+
+- owner of posts
   - can delete
     - temp hide
       - for temporary concens
     - edit (60 days)
     - delete own posts
-- ^^co-authors^^
+- co-authors
   - can are prompted to contact owner or admin if they have not consented to posting
 - By default...
   - **posts cannot be deleted** by admin. This is to ensure all evidences for abuse are stored.
   - **Accounts cannot be banned**. Only put to read-only. Prevents misuse.
 - Access to
   - delete post/ban accounts can only be done in the database itself
-
-`personal_email` allows user access even after graduation (incase university deletes account)
-
-- server checks sign_in_user or personal_email for permission level
-
-`last_submission_time` unix timestamp
-
-`rate_limit` int; submissions per hour; default 5
-
-- -1 for every new post until 1 is reached
-  - allows new users to backtrack their papers and submit past papers
-- calculates `last_submission_time` before allowing Create Operation
-
-`isFrozen` bool; prevents CUD of own works for abusive accounts. Used for Silliman accounts.
-
-`favorites` list of uuids; posts that have been favorited by user
 
 ## Paper
 
@@ -61,17 +65,21 @@
 - `authors`
   - list, email format only
 - `abstract`
-- `tags`
-  - cannot start with `admin_`
+- `adminTags`
+  - `admin_` tags
+    - syntax `HEX COLOR`, `_Text`
     - UI will put admin\_ in the top
       - should be a list of priorities that could be easily edited
       - reject user input
       - reject in requests
-  - `admin_` tags
-    - syntax `admin_`, `HEX COLOR`, `_Text`
+- `tags`
 - `department`
-- `date` date submitted/published
-  - default to today
+- `status`
+  - 0 = Draft
+    = Date = Done
+  - Draft, Done (Date)
+    - date submitted/published
+    - default to Draft
 - `created`
 - `last-modified`
 
