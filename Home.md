@@ -1,3 +1,3 @@
-Welcome to the academic-databank wiki!
+[Database Structure](./Database-Structure.md)
 
-[Database Structure](https://github.com/earlsab/academic-databank/wiki/Database-Structure)
+[API Documentation](./API Documentation.md)
