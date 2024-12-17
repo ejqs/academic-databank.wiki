@@ -64,9 +64,9 @@
 - `tags`
   - cannot start with `admin_`
     - UI will put admin\_ in the top
-      - {{[[TODO]]}} should be a list of priorities that could be easily edited
-    - {{[[TODO]]}} reject user input
-    - {{[[TODO]]}} reject in requests
+      - should be a list of priorities that could be easily edited
+      - reject user input
+      - reject in requests
   - `admin_` tags
     - syntax `admin_`, `HEX COLOR`, `_Text`
 - `department`
